@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Laleler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>PIXEL LALELER</h1>
+  <p>256 × 144 piksel. Her piksel kodla tek tek boyanır.</p>
+</header>
+
+<main>
+  <div class="frame">
+    <canvas id="c" width="256" height="144" aria-label="Piksel sanatı lale bahçesi"></canvas>
+  </div>
+
+  <section class="panel" aria-label="Kontroller">
+    <label>Lale sayısı <input id="count" type="range" min="3" max="16" value="9"><output id="countOut">9</output></label>
+    <label>Rüzgâr <input id="wind" type="range" min="0" max="10" value="4"><output id="windOut">4</output></label>
+    <label>Renk
+      <select id="palette">
+        <option value="mix">Karışık</option>
+        <option value="red">Kırmızı</option>
+        <option value="pink">Pembe</option>
+        <option value="yellow">Sarı</option>
+        <option value="purple">Mor</option>
+        <option value="white">Beyaz</option>
+      </select>
+    </label>
+    <label>Zaman
+      <select id="time">
+        <option value="dusk">Alacakaranlık</option>
+        <option value="night">Gece</option>
+        <option value="day">Gündüz</option>
+      </select>
+    </label>
+    <label>Tohum <input id="seed" type="number" value="2024" min="0" max="999999"></label>
+    <button id="regen" type="button">Yeni bahçe</button>
+    <button id="save" type="button">PNG kaydet</button>
+  </section>
+</main>
+
+<footer>Tohum aynı kalırsa aynı bahçe çıkar.</footer>
+<script src="script.js"></script>
+</body>
+</html>
